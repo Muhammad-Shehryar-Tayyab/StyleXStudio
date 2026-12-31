@@ -1,0 +1,6 @@
+{
+  "name": "Style X Studio – Premium Barber Shop & Grooming in Rawalpindi",
+  "description": "Experience luxury men's grooming at Style X Studio in Satellite Town, Rawalpindi. Premium haircuts, beard styling, hot towel treatments, and expert craft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
